@@ -1,0 +1,339 @@
+/*
+ * EduLearn Landing Page Stylesheet
+ *
+ * This stylesheet defines the visual presentation for a simple
+ * landing page modeled on the user's React component. It uses
+ * custom CSS variables for colors and spacing, implements
+ * gradients, and provides responsive layouts for modern
+ * browsers. Icons are loaded from the local ``icons`` folder.
+ */
+
+/* Root variables for theme colors and spacing */
+:root {
+  --color-primary: #4f46e5;   /* Indigo primary color */
+  --color-secondary: #9333ea; /* Purple secondary accent */
+  --color-accent: #f59e0b;   /* Amber accent used for icons */
+  --color-muted: #f3f4f6;    /* Light grey for muted backgrounds */
+  --color-text: #111827;     /* Dark grey for primary text */
+  --color-text-muted: #6b7280; /* Medium grey for secondary text */
+  --container-max-width: 1200px;
+  --spacing-section: 5rem;
+}
+
+/* Global reset and typography */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--color-text);
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img, svg {
+  vertical-align: middle;
+}
+
+.container {
+  width: 90%;
+  max-width: var(--container-max-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Utility classes for spacing */
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+.mb-8 { margin-bottom: 2rem; }
+.mt-8 { margin-top: 2rem; }
+
+/* Hero Section */
+.hero-gradient {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  color: #ffffff;
+  padding-top: var(--spacing-section);
+  padding-bottom: var(--spacing-section);
+  text-align: center;
+}
+
+.hero-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #fcd34d, #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-text {
+  font-size: 1.125rem;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  color: rgba(255,255,255,0.9);
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #ffffff;
+  color: var(--color-primary);
+}
+.btn-primary:hover {
+  background-color: rgba(255,255,255,0.85);
+}
+
+.btn-outline {
+  border: 2px solid rgba(255,255,255,0.4);
+  color: #ffffff;
+  background-color: transparent;
+}
+.btn-outline:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+/* Stats Section */
+.stats-section {
+  background-color: var(--color-muted);
+  border-bottom: 1px solid #e5e7eb;
+  padding: 3rem 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 0.25rem;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+/* Features Section */
+.features-section {
+  background: linear-gradient(180deg, #f9fafb 0%, #ffffff 100%);
+  padding: var(--spacing-section) 0;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.feature-card {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  padding: 1.5rem;
+  transition: box-shadow 0.2s ease;
+}
+.feature-card:hover {
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.feature-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.5rem;
+  background-color: rgba(245, 158, 11, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.feature-icon img {
+  width: 1.5rem;
+  height: 1.5rem;
+  stroke: var(--color-accent);
+}
+
+.feature-title {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+}
+
+.feature-description {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+/* Courses Section */
+.courses-section {
+  padding: var(--spacing-section) 0;
+}
+
+.courses-header {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.courses-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.course-card {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+.course-card:hover {
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.course-image img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.course-content {
+  padding: 1rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.course-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.course-description {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  flex-grow: 1;
+  margin-bottom: 0.75rem;
+}
+
+.course-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.course-price {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.courses-empty {
+  text-align: center;
+  background-color: rgba(0,0,0,0.03);
+  border-radius: 0.75rem;
+  padding: 3rem;
+}
+
+/* CTA Section */
+.cta-section {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  color: #ffffff;
+  padding: var(--spacing-section) 0;
+  text-align: center;
+}
+
+.cta-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #fcd34d, #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cta-text {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.9);
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+.cta-benefits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.cta-benefit {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.cta-benefit img {
+  width: 1rem;
+  height: 1rem;
+  stroke: currentColor;
+}
+
+/* Responsive tweaks */
+@media (min-width: 768px) {
+  .hero-heading {
+    font-size: 3rem;
+  }
+  .courses-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduLearn | Transform Your Future Through Learning</title>
+  <!--
+    This HTML file defines a static landing page inspired by the
+    user's React component. It includes sections for a hero,
+    statistics, features, courses, and a call‑to‑action. Styles are
+    defined in the accompanying style.css file. Icons are stored
+    locally in the ``icons`` folder.
+  -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Import Google Font for better typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero-gradient">
+    <div class="container">
+      <h1 class="hero-heading">Transform Your Future Through Learning</h1>
+      <p class="hero-text">
+        Access world-class courses from expert instructors. Build new skills,
+        advance your career, and unlock your potential.
+      </p>
+      <div class="hero-buttons">
+        <a href="#courses" class="btn btn-primary">Explore Courses <span style="margin-left:0.5rem;">&#8594;</span></a>
+        <a href="#" class="btn btn-outline">Start Free Trial</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat">
+          <div class="stat-value">10K+</div>
+          <div class="stat-label">Students</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">200+</div>
+          <div class="stat-label">Courses</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">50+</div>
+          <div class="stat-label">Instructors</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">95%</div>
+          <div class="stat-label">Satisfaction</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section">
+    <div class="container">
+      <div class="mb-8" style="text-align:center;">
+        <h2 style="font-size:2rem;font-weight:700;margin-bottom:0.5rem;">Why Choose EduLearn?</h2>
+        <p class="feature-description" style="max-width:600px;margin:0 auto;">
+          Our platform combines cutting-edge technology with expert instruction to deliver an unparalleled
+          learning experience.
+        </p>
+      </div>
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img src="icons/book-open.svg" alt="Expert-Led Courses" />
+          </div>
+          <div class="feature-title">Expert-Led Courses</div>
+          <p class="feature-description">Learn from industry professionals with real-world experience.</p>
+        </div>
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img src="icons/users.svg" alt="Interactive Learning" />
+          </div>
+          <div class="feature-title">Interactive Learning</div>
+          <p class="feature-description">Engage with hands-on projects and collaborative exercises.</p>
+        </div>
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img src="icons/award.svg" alt="Certificates" />
+          </div>
+          <div class="feature-title">Certificates</div>
+          <p class="feature-description">Earn recognized certificates upon course completion.</p>
+        </div>
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img src="icons/zap.svg" alt="Learn at Your Pace" />
+          </div>
+          <div class="feature-title">Learn at Your Pace</div>
+          <p class="feature-description">Access course materials anytime, anywhere on any device.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses" class="courses-section">
+    <div class="container">
+      <div class="courses-header">
+        <div>
+          <h2>Featured Courses</h2>
+          <p style="color:var(--color-text-muted);">Start learning with our most popular courses</p>
+        </div>
+        <a href="#" class="btn btn-outline" style="display:none;">View All Courses <span style="margin-left:0.25rem;">&#8594;</span></a>
+      </div>
+      <div class="courses-grid">
+        <!-- Course 1 -->
+        <div class="course-card">
+          <div class="course-image">
+            <img src="https://images.unsplash.com/photo-1487058792275-bc71452459dc?auto=format&fit=crop&w=600&q=60" alt="Introduction to React" />
+          </div>
+          <div class="course-content">
+            <div class="course-title">Introduction to React</div>
+            <div class="course-description">Learn the fundamentals of React, a popular JavaScript library for building user interfaces.</div>
+            <div class="course-info">
+              <span class="course-price">$49</span>
+              <span>12 lessons</span>
+            </div>
+          </div>
+        </div>
+        <!-- Course 2 -->
+        <div class="course-card">
+          <div class="course-image">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=60" alt="Advanced JavaScript" />
+          </div>
+          <div class="course-content">
+            <div class="course-title">Advanced JavaScript</div>
+            <div class="course-description">Deepen your understanding of JavaScript with advanced concepts and best practices.</div>
+            <div class="course-info">
+              <span class="course-price">$79</span>
+              <span>18 lessons</span>
+            </div>
+          </div>
+        </div>
+        <!-- Course 3 -->
+        <div class="course-card">
+          <div class="course-image">
+            <img src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?auto=format&fit=crop&w=600&q=60" alt="Web Design Fundamentals" />
+          </div>
+          <div class="course-content">
+            <div class="course-title">Web Design Fundamentals</div>
+            <div class="course-description">Discover the principles of good web design and create beautiful, user‑friendly sites.</div>
+            <div class="course-info">
+              <span class="course-price">$59</span>
+              <span>15 lessons</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="cta-heading">Ready to Start Your Learning Journey?</h2>
+      <p class="cta-text">
+        Join thousands of students already learning on EduLearn. Get access to our full library of courses.
+      </p>
+      <div class="hero-buttons" style="justify-content:center;">
+        <a href="#" class="btn btn-primary">Get Started Free <span style="margin-left:0.5rem;">&#8594;</span></a>
+      </div>
+      <div class="cta-benefits">
+        <div class="cta-benefit"><img src="icons/check-circle.svg" alt="No credit card required" />No credit card required</div>
+        <div class="cta-benefit"><img src="icons/check-circle.svg" alt="Cancel anytime" />Cancel anytime</div>
+        <div class="cta-benefit"><img src="icons/check-circle.svg" alt="24/7 support" />24/7 support</div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
